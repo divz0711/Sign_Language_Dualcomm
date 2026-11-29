@@ -1,7 +1,7 @@
-# HastaAI 🤟
+# HastaAI 
 ### A Two-Way Sign Communication Prototype
 HastaAI is a Python-based dual sign communication prototype designed to explore communication between sign gestures and written text.
-## 🌟 Features
+## Features
 
 ### 1. Sign-to-Text Recognition
 - Uses a webcam to capture hand gestures.
