@@ -22,14 +22,14 @@ HastaAI is a Python-based dual sign communication prototype designed to explore 
 - Provides access to the official Indian Sign Language dictionary.
 - Uses fingerspelling as a fallback rather than claiming full sign-language translation.
 
-## 💡 Project Novelty
+##  Project Novelty
 
 HastaAI explores two-way communication:
 1. Sign gestures can be converted into text.
 2. Typed text can be represented through fingerspelling, with links to verified ISL learning resources.
 The aim is to make basic communication more accessible through an interactive prototype.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - Python
 - OpenCV
 - MediaPipe
@@ -39,7 +39,7 @@ The aim is to make basic communication more accessible through an interactive pr
 - Joblib
 - Streamlit
 
-## 🚀 Installatio
+##  Installations
 Clone or download the project.
 Open the project folder in VS Code.
 Create and activate a virtual environment:
